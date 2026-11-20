@@ -1,5 +1,7 @@
 # meter-anomaly-lab
 
+[![CI](https://github.com/AmeesAnsari/meter-anomaly-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/AmeesAnsari/meter-anomaly-lab/actions/workflows/ci.yml) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue) [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 Find the faults hiding in smart-meter data, and measure how well you find them.
 
 AMI head-end systems deliver millions of 15-minute register reads, and some of them are wrong: communication gaps, stuck registers, glitch spikes, register rollbacks, and drops in consumption that might be tampering. This repo has three parts:
